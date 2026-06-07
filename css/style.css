@@ -1,0 +1,656 @@
+/* =========================
+   IMPORTAR FUENTE
+========================= */
+
+@import url('https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Montserrat:wght@300;400;500;600&display=swap');
+
+/* =========================
+   CONFIGURACIÓN GENERAL
+========================= */
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html{
+    scroll-behavior:smooth;
+}
+
+body{
+    background:
+    radial-gradient(
+    circle at top,
+    #1a1a1a,
+    #050505 60%
+    );
+
+    color:white;
+
+    font-family:'Montserrat',sans-serif;
+
+    overflow-x:hidden;
+}
+
+/* =========================
+   HERO
+========================= */
+
+.hero{
+    min-height:100vh;
+
+    display:flex;
+    flex-direction:column;
+
+    justify-content:center;
+    align-items:center;
+
+    text-align:center;
+
+    padding:20px;
+
+    position: relative;
+    overflow: hidden;
+
+    gap: 15px;
+}
+
+.logo{
+
+    font-size:80px;
+
+    margin-bottom:20px;
+
+    color:#d4af37;
+
+    text-shadow:
+    0 0 10px rgba(212,175,55,.8),
+    0 0 20px rgba(212,175,55,.6),
+    0 0 40px rgba(212,175,55,.3);
+}
+
+h1{
+
+    font-family:'Cinzel',serif;
+
+    color:#d4af37;
+
+    font-size:3rem;
+
+    max-width:900px;
+
+    line-height:1.1;
+
+    margin-bottom:20px;
+
+    text-shadow:
+    0 0 10px rgba(212,175,55,.5),
+    0 0 20px rgba(212,175,55,.3);
+}
+
+.hero p{
+
+    font-size:1.2rem;
+
+    line-height:1.7;
+
+    color:#f5f5f5;
+
+    margin-bottom:30px;
+}
+
+/* =========================
+   BOTÓN
+========================= */
+
+button{
+
+    background:#d4af37;
+
+    color:#000;
+
+    border:none;
+
+    padding:16px 40px;
+
+    border-radius:30px;
+
+    font-size:1rem;
+
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:.3s;
+}
+
+button:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:
+    0 0 20px rgba(212,175,55,.5);
+}
+
+/* =========================
+   SECCIONES
+========================= */
+
+section{
+    padding:80px 20px;
+}
+
+#detalles{
+    max-width:1100px;
+    margin:auto;
+}
+
+#detalles h2{
+
+    text-align:center;
+
+    font-family:'Cinzel',serif;
+
+    color:#d4af37;
+
+    font-size:2.5rem;
+
+    margin-bottom:50px;
+}
+
+/* =========================
+   TARJETAS
+========================= */
+
+.card{
+
+    background:#111;
+
+    border:1px solid rgba(212,175,55,.25);
+
+    border-radius:20px;
+
+    padding:30px;
+
+    margin-bottom:25px;
+
+    text-align:center;
+
+    transition:.4s;
+}
+
+.card:hover{
+
+    transform:translateY(-8px);
+
+    border-color:#d4af37;
+
+    box-shadow:
+    0 0 25px rgba(212,175,55,.15);
+}
+
+.card h3{
+
+    color:#d4af37;
+
+    font-family:'Cinzel',serif;
+
+    margin-bottom:15px;
+
+    font-size:1.4rem;
+}
+
+.card p{
+
+    font-size:1.1rem;
+
+    line-height:1.8;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+
+@media(max-width:768px){
+
+    .logo{
+        font-size:70px;
+    }
+
+    h1{
+        font-size:2.5rem;
+    }
+
+    .hero p{
+        font-size:1rem;
+    }
+
+    #detalles h2{
+        font-size:2rem;
+    }
+
+}
+
+/* =========================
+   CUENTA REGRESIVA
+========================= */
+
+#contador{
+
+    max-width:1100px;
+
+    margin:auto;
+
+    text-align:center;
+}
+
+#contador h2{
+
+    color:#d4af37;
+
+    font-family:'Cinzel',serif;
+
+    margin-bottom:50px;
+
+    font-size:2.5rem;
+}
+
+.countdown{
+
+    display:grid;
+
+    grid-template-columns:repeat(4,1fr);
+
+    gap:20px;
+}
+
+.time-box{
+
+    background:#111;
+
+    border:1px solid rgba(212,175,55,.25);
+
+    border-radius:20px;
+
+    padding:30px;
+
+    transition:.3s;
+}
+
+.time-box:hover{
+
+    transform:translateY(-8px);
+
+    border-color:#d4af37;
+}
+
+.time-box span{
+
+    display:block;
+
+    font-size:3rem;
+
+    font-weight:bold;
+
+    color:#d4af37;
+}
+
+.time-box p{
+
+    margin-top:10px;
+
+    color:white;
+}
+
+@media(max-width:768px){
+
+    .countdown{
+        grid-template-columns:repeat(2,1fr);
+    }
+
+}
+
+/* =========================
+   ECG ANIMADO
+========================= */
+
+.ecg-container{
+
+    width:100%;
+
+    max-width:900px;
+
+    margin:20px auto;
+}
+
+.ecg{
+
+    width:100%;
+}
+
+.ecg path{
+
+    fill:none;
+
+    stroke:#d4af37;
+
+    stroke-width:5;
+
+    stroke-linecap:round;
+
+    stroke-linejoin:round;
+
+    filter:
+    drop-shadow(
+    0 0 8px #d4af37);
+
+    stroke-dasharray:2000;
+
+    stroke-dashoffset:2000;
+
+    animation:
+    ecgDraw 5s linear infinite;
+
+    opacity: .9;
+}
+
+@keyframes ecgDraw{
+
+    to{
+        stroke-dashoffset:0;
+    }
+
+}
+
+.particles{
+
+    position:absolute;
+
+    inset:0;
+
+    pointer-events:none;
+
+    overflow:hidden;
+}
+
+.particles::before,
+.particles::after{
+
+    content:"";
+
+    position:absolute;
+
+    width:100%;
+
+    height:100%;
+
+    background-image:
+
+    radial-gradient(
+    #d4af37 1px,
+    transparent 1px);
+
+    background-size:40px 40px;
+
+    opacity:.15;
+
+    animation:
+    floatParticles 15s linear infinite;
+}
+
+.particles::after{
+
+    animation-duration:25s;
+
+    opacity:.08;
+}
+
+@keyframes floatParticles{
+
+    from{
+        transform:translateY(0);
+    }
+
+    to{
+        transform:translateY(-200px);
+    }
+
+}
+
+/* =========================
+   WHATSAPP
+========================= */
+
+#confirmacion{
+
+    text-align:center;
+
+    max-width:900px;
+
+    margin:auto;
+}
+
+#confirmacion h2{
+
+    color:#d4af37;
+
+    font-family:'Cinzel',serif;
+
+    margin-bottom:20px;
+}
+
+#confirmacion p{
+
+    margin-bottom:30px;
+}
+
+.whatsapp-btn{
+
+    display:inline-block;
+
+    background:#25D366;
+
+    color:white;
+
+    text-decoration:none;
+
+    padding:18px 35px;
+
+    border-radius:15px;
+
+    font-weight:bold;
+
+    transition:.3s;
+}
+
+.whatsapp-btn:hover{
+
+    transform:translateY(-5px);
+
+    box-shadow:
+    0 0 25px rgba(37,211,102,.5);
+}
+
+/* =========================
+   ANIMACIONES SCROLL
+========================= */
+
+.reveal{
+
+    opacity:0;
+
+    transform:translateY(60px);
+
+    transition:
+    opacity 1s ease,
+    transform 1s ease;
+}
+
+.reveal.active{
+
+    opacity:1;
+
+    transform:translateY(0);
+}
+
+.frase{
+
+    margin-top:40px;
+
+    text-align:center;
+
+    font-style:italic;
+
+    color:#cfcfcf;
+
+    max-width:700px;
+
+    margin-left:auto;
+    margin-right:auto;
+}
+
+/* =========================
+   UBICACIÓN
+========================= */
+
+#ubicacion{
+
+    max-width:900px;
+
+    margin:auto;
+
+    text-align:center;
+}
+
+#ubicacion h2{
+
+    color:#d4af37;
+
+    font-family:'Cinzel',serif;
+
+    margin-bottom:40px;
+}
+
+.maps-btn{
+
+    display:inline-block;
+
+    margin-top:20px;
+
+    background:#d4af37;
+
+    color:#000;
+
+    text-decoration:none;
+
+    padding:15px 30px;
+
+    border-radius:30px;
+
+    font-weight:bold;
+
+    transition:.3s;
+}
+
+.maps-btn:hover{
+
+    transform:translateY(-3px);
+
+    box-shadow:
+    0 0 20px rgba(212,175,55,.4);
+}
+
+.hero h1,
+.hero p,
+.hero button,
+.ecg-container{
+
+    opacity:0;
+
+    animation:
+    fadeInUp 1s ease forwards;
+}
+
+.hero h1{
+    animation-delay:.2s;
+}
+
+.hero p{
+    animation-delay:.6s;
+}
+
+.ecg-container{
+    animation-delay:1s;
+}
+
+.hero button{
+    animation-delay:1.4s;
+}
+
+@keyframes fadeInUp{
+
+    from{
+
+        opacity:0;
+
+        transform:
+        translateY(30px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:
+        translateY(0);
+
+    }
+}
+
+footer{
+
+    text-align:center;
+
+    padding:60px 20px;
+
+    border-top:1px solid rgba(212,175,55,.2);
+
+    margin-top:80px;
+}
+
+footer p{
+
+    color:#d4af37;
+
+    font-size:1.2rem;
+
+    margin-bottom:10px;
+}
+
+footer small{
+
+    color:#999;
+}
+
+.intro{
+    max-width:700px;
+    margin:20px auto;
+    color:#d0d0d0;
+    line-height:1.8;
+}
+
+.mapa{
+
+    width:100%;
+
+    height:450px;
+
+    border:none;
+
+    border-radius:20px;
+
+    box-shadow:
+    0 0 20px rgba(212,175,55,.2);
+}
